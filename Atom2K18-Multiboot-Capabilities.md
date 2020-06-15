@@ -43,12 +43,12 @@ Here is a brief summary of what's included in each core:
 ## Core 2
 
 * 6502 processor
-* all features except the SID, Mouse and Profiling Counters
+* all features except the SID, Mouse
 
 ## Core 3
 
 * 65C02 processor
-* all features except the SID, Mouse and Profiling Counters
+* all features except the SID, Mouse
 
 ## Core 4
 
