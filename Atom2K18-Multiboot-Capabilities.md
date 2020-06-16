@@ -84,5 +84,50 @@ When the AtoMMC2 is missing, accesses to #B4xx are redirected to the expansion b
 
 [ Future: another option might be to use AtoMMC Pi on the internal Raspberry Pi ]
 
+# FPGA Utilization
 
+## 20200616_1228 Release
 
+```
+CORE 0
+  Number of Slice Registers:                 3,192 out of  11,440   27%
+  Number of Slice LUTs:                      4,371 out of   5,720   76%
+  Number of RAMB16BWERs:                        22 out of      32   68%
+  Number of RAMB8BWERs:                          8 out of      64   12%
+CORE 1
+  Number of Slice Registers:                 3,203 out of  11,440   27%
+  Number of Slice LUTs:                      4,346 out of   5,720   75%
+  Number of RAMB16BWERs:                        23 out of      32   71%
+  Number of RAMB8BWERs:                          7 out of      64   10%
+CORE 2
+  Number of Slice Registers:                 3,728 out of  11,440   32%
+  Number of Slice LUTs:                      5,098 out of   5,720   89%
+  Number of RAMB16BWERs:                        31 out of      32   96%
+  Number of RAMB8BWERs:                          1 out of      64    1%
+CORE 3
+  Number of Slice Registers:                 3,706 out of  11,440   32%
+  Number of Slice LUTs:                      5,123 out of   5,720   89%
+  Number of RAMB16BWERs:                        31 out of      32   96%
+  Number of RAMB8BWERs:                          1 out of      64    1%
+CORE 4
+  Number of Slice Registers:                 3,771 out of  11,440   32%
+  Number of Slice LUTs:                      5,237 out of   5,720   91%
+  Number of RAMB16BWERs:                        22 out of      32   68%
+  Number of RAMB8BWERs:                          8 out of      64   12%
+CORE 5
+  Number of Slice Registers:                 3,774 out of  11,440   32%
+  Number of Slice LUTs:                      5,092 out of   5,720   89%
+  Number of RAMB16BWERs:                        23 out of      32   71%
+  Number of RAMB8BWERs:                          7 out of      64   10%
+CORE 6
+  Number of Slice Registers:                 4,108 out of  11,440   35%
+  Number of Slice LUTs:                      5,562 out of   5,720   97%
+  Number of RAMB16BWERs:                        29 out of      32   90%
+  Number of RAMB8BWERs:                          2 out of      64    3%
+CORE 7
+  Number of Slice Registers:                 4,077 out of  11,440   35%
+  Number of Slice LUTs:                      5,505 out of   5,720   96%
+  Number of RAMB16BWERs:                        30 out of      32   93%
+  Number of RAMB8BWERs:                          2 out of      64    3%
+```
+Note: The RAMB8BWERs and the RAMB16BWERs cannot be used at the same time. 
