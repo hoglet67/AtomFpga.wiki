@@ -22,9 +22,9 @@ Atom 2K18 now has more features and options than will fit into the relatively sm
 * Page Access Memory (PAM)
 * Programmable Palette
 
-To allow a choice of features, we pre-build multiple versions of the Atom 2K18 Core. 
+To allow a choice of features, we have pre-built multiple versions of the Atom 2K18 Core. 
 
-To save having to keep re-programming the FPGA EEPROM, each core includes a multiboot capability, which allows switching to another core on-the-fly using a poke from the Atom.
+To save having to keep re-programming the FPGA EEPROM, we have also added a multiboot capability, which allows switching to another core on-the-fly using a poke from the Atom.
 
 # Details of each Core
 
@@ -32,7 +32,7 @@ The current multi-boot FPGA image includes 8 cores:
 
 The cores are organized into pairs, where the even number core uses a 6502 processor and the odd numbered core uses a 65C02 processor. There are no other differences between the cores in a pair.
 
-Here is a brief summary of what's excluded in each core:
+Here is a brief summary of what's excluded in each core pair:
 
 ## Core 0 / 1
 
