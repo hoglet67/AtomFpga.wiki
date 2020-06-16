@@ -26,39 +26,49 @@ To allow a choice of features, we added a multiboot capability, which allows swi
 
 # Details of each Core
 
-The current multi-boot FPGA image includes 6 cores:
+The current multi-boot FPGA image includes 8 cores:
 
-Here is a brief summary of what's included in each core:
+Here is a brief summary of what's excluded in each core:
 
 ## Core 0
 
 * 6502 processor
-* all features except the ICE Debugger
+* excludes the ICE Debugger
 
 ## Core 1
 
 * 65C02 processor
-* all features except the ICE Debugger
+* excludes the ICE Debugger
 
 ## Core 2
 
 * 6502 processor
-* all features except the SID, Mouse
+* excludes the SID, Mouse
 
 ## Core 3
 
 * 65C02 processor
-* all features except the SID, Mouse
+* excludes the SID, Mouse
 
 ## Core 4
 
 * 6502 processor
-* all features except the AtoMMC2
+* excludes the AtoMMC2
 
 ## Core 5
 
 * 65C02 processor
-* all features except the AtoMMC2
+* excludes the AtoMMC2
+
+## Core 6
+
+* 6502 processor
+* excludes the Mouse, Uart, Hardware Scrolling, Double Buffered Video Memory, ProfilingCounters, RTC
+
+## Core 7
+
+* 65C02 processor
+* excludes the Mouse, Uart, Hardware Scrolling, Double Buffered Video Memory, ProfilingCounters, RTC
 
 # Usage Notes
 
@@ -71,6 +81,8 @@ The user can select a different core as follows:
 * ?#BFFB=#83 will select core 3
 * ?#BFFB=#84 will select core 4
 * ?#BFFB=#85 will select core 5
+* ?#BFFB=#86 will select core 6
+* ?#BFFB=#87 will select core 7
 
 When a core is selected, the Atom will immediately reboot into that core. Any programs in main memory will remain, but video memory (#8000-#9FFF) will be wiped (as this resides with the FPGA).
 
