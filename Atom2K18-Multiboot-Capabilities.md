@@ -40,7 +40,8 @@ Here is a brief summary of what's excluded in each core:
 ## Core 2 / 3
 
 * 6502 processor (Core 2) or 65C02 processor (Core 3)
-* excludes the SID, Mouse
+* excludes the SID
+* excludes the Mouse
 
 ## Core 4 / 5
 
@@ -50,7 +51,12 @@ Here is a brief summary of what's excluded in each core:
 ## Core 6 / 7
 
 * 6502 processor (Core 6) or 65C02 processor (Core 7)
-* excludes the Mouse, Uart, Hardware Scrolling, Double Buffered Video Memory, ProfilingCounters, RTC
+* excludes the Mouse
+* excludes the UART
+* excludes the Hardware Scrolling
+* excludes the Double Buffered Video Memory
+* excludes the Profiling Counters
+* excludes the RTC
 
 # Usage Notes
 
