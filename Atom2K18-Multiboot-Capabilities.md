@@ -1,6 +1,6 @@
 # Introduction
 
-Atom 2K18 now has more features and options than will fit into the relatively small XC6SLX9 FPGA:
+Atom 2K18 now has more features and options than will fit into the relatively small Xilinx XC6SLX9 FPGA:
 
 * 6502 or 65C02 processor
 * Atom2K15 RAM/ROM support
@@ -22,7 +22,9 @@ Atom 2K18 now has more features and options than will fit into the relatively sm
 * Page Access Memory (PAM)
 * Programmable Palette
 
-To allow a choice of features, we added a multiboot capability, which allows switching between cores on-the-fly using a poke from the Atom. This is possible because the FPGA EEPROM has space for 12 cores (seperate FPGA bitstreams).
+To allow a choice of features, we pre-build multiple versions of the Atom 2K18 Core. 
+
+To save having to keep re-programming the FPGA EEPROM, each core includes a multiboot capability, which allows switching to another core on-the-fly using a poke from the Atom.
 
 # Details of each Core
 
