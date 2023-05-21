@@ -6,6 +6,7 @@ A feature-rich port of AtomFpga to the Tang Nano 9K:
 
 Features
 * HDMI output (640x480 @ 60Hz)
+* optional VGA output 640x480 @ 60Hz)
 * 64K ROM (uses external SPI flash)
 * 128K Program RAM (uses PSRAM)
 * 6K Video RAM (used Dual Ported Block RAM)
