@@ -88,13 +88,13 @@ Sorry about having to do this, at some point I'll change this to a be a git sub-
 
 As Block RAM is scarse on the FPGA, on power up 16K of ROM content is loaded from the external SPI FLASH into PSRAM. This 16K comprises Atom Basic, Floating Point, AtoMMC and Kernel, which are 4K each.
 
-The only way to program the external SPI FLASH is using openFPGAloader
+The easiest way to program the external SPI FLASH is using openFPGAloader
 
 ``` 
 openFPGALoader -b tangnano9k --external-flash --offset 65536 roms/16K_avr.rom
 ```
 
-This takes about 10 minutes, as the only way to write the SPI Flash is bit banging via JTAG boundary scan
+This takes about 10 minutes, as the SPI Flash is written by bit banging the interface using JTAG boundary scan
 
 ## Programming internal FLASH with FPGA image
 
