@@ -1,6 +1,6 @@
 ## Introduction
 
-A feature-rich port of AtomFpga to the Tang Nano 9K:
+AtomFpga includes a feature-rich port for the [SiPEED Tang Nano 9K](https://wiki.sipeed.com/hardware/en/tang/Tang-Nano-9K/Nano-9K.html).
 
 <a href="url"><img src="/hoglet67/AtomFpga/wiki/images/tangnano9k_breadboard2.jpg" width="640" ></a>
 
