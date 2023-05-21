@@ -7,31 +7,32 @@ AtomFpga includes a feature-rich port for the [SiPEED Tang Nano 9K](https://wiki
 Features
 * HDMI output (640x480 @ 60Hz)
 * optional VGA output (640x480 @ 60Hz)
-* 64K ROM (uses external SPI flash)
+* 64K ROM (uses external SPI FLASH)
 * 128K Program RAM (uses PSRAM)
-* 6K Video RAM (used Dual Ported Block RAM)
-* Atom 2K15 compatible RAM/ROM Model
-* AtoMMC (uses a AVR soft core with 2KB RAM and 18KB ROM)
-* Supports SD and SDHC cards
+* 8K Video RAM (used Dual Ported Block RAM)
+* Atom 2K15 compatible RAM/ROM expansion
+* AtoMMC file system (this uses an AVR soft core with 2KB RAM and 18KB ROM)
+* Supports FAT-32 formatted SD/SDHC cards
 * 80x40 video extensions inc. hardware scrolling
 * PS/2 Keyboard
 * PS/2 Mouse
+* optional UART
 * SID audio
 * 1MHz and 2MHz operation
-- 11 bit wide GPIO bus, can be used for tracing 6502 activity
+* 11 bit wide GPIO bus, can be used for tracing 6502 activity
 
 ## Connections
 
-Minimally you just need:
+Minimally you need:
 * power (via the USB C cable)
 * a DVI monitor (via the HDMI connector)
-* a Micro SD Card formatted in FAT-32 with the Atom Software Archive unzipped onto it
+* a Micro SD/SDHC Card formatted in FAT-32 with the Atom Software Archive unzipped onto it
 * a PS/2 keyboard
-* audio (via two 3K3 resistors and a 4.7uF capacitor)
+* mono audio (via two 3K3 resistors and a 4.7uF capacitor)
 
 <a href="url"><img src="/hoglet67/AtomFpga/wiki/images/tangnano9k_breadboard1.jpg" width="640" ></a>
 
-The PS/2 keyboard is the tricky part. If you can find one that works when powered from 3.3V then it can be directly connect. Otherwise you will need to use some bidirectional level shifter.
+The PS/2 keyboard is the tricky part. If you can find one that works when powered from 3.3V then it can be directly connect. Otherwise you will need to use some bidirectional level shifters ([like this](https://www.sparkfun.com/products/12009))
 
 See the .CST file for the pin connections:
 https://github.com/hoglet67/AtomFpga/blob/master/gowin/AtomFpga_TangNano9K/src/AtomFpga_TangNano9K.cst
