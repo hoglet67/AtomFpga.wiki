@@ -49,7 +49,8 @@ cmake ..
 make
 sudo make install
 ```
-On Windows 10 you'll need to do this using WSL
+On Windows 10 you'll need to do this using WSL2, which is a bit more involved, see the Windows section on this page:
+https://learn.lushaylabs.com/os-toolchain-manual-installation/
 
 ## Building the FPGA bitstream file
 
