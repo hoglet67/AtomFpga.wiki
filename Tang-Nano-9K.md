@@ -2,6 +2,8 @@
 
 A feature-rich port of AtomFpga to the Tang Nano 9K:
 
+<a href="url"><img src="/hoglet67/AtomFpga/wiki/images/tangnano9k_breadboard2.jpg" width="640" ></a>
+
 Features
 * HDMI output (640x480 @ 60Hz)
 * 64K ROM (uses external SPI flash)
@@ -16,8 +18,6 @@ Features
 * SID audio
 * 1MHz and 2MHz operation
 
-<a href="url"><img src="/hoglet67/AtomFpga/wiki/images/tangnano9k_breadboard1.jpg" width="640" ></a>
-
 ## Connections
 
 Minimally you just need:
@@ -27,7 +27,7 @@ Minimally you just need:
 * a PS/2 keyboard
 * audio (via two 3K3 resistors and a 4.7uF capacitor)
 
-<a href="url"><img src="/hoglet67/AtomFpga/wiki/images/tangnano9k_breadboard2.jpg" width="640" ></a>
+<a href="url"><img src="/hoglet67/AtomFpga/wiki/images/tangnano9k_breadboard1.jpg" width="640" ></a>
 
 The PS/2 keyboard is the tricky part. If you can find one that works when powered from 3.3V then it can be directly connect. Otherwise you will need to use some bidirectional level shifter.
 
