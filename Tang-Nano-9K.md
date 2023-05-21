@@ -105,6 +105,6 @@ openFPGALoader -b tangnano9k -f gowin/AtomFpga_TangNano9K/impl/pnr/AtomFpga_Tang
 ## Creating the SD Card
 
 * The SD Card should be formatted with FAT-32
-* Download the latest version of the Atom Software Archive from (https://github.com/hoglet67/AtomSoftwareArchive/releases/download/V12_04/AtomSoftwareArchive_20230408_1027_V12.04.zip)[here]
+* Download the latest version of the Atom Software Archive from  [here](https://github.com/hoglet67/AtomSoftwareArchive/releases/download/V12_04/AtomSoftwareArchive_20230408_1027_V12.04.zip)
 * Unzip this onto the (blank) SD card
 
