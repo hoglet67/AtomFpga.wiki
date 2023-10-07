@@ -64,13 +64,13 @@ https://learn.lushaylabs.com/os-toolchain-manual-installation/
 
 ## Building the FPGA bitstream file
 
-* Checkout the AtomFpga project:
+* Clone the AtomFpga project:
 ```
-git checkout https://github.com/hoglet67/AtomFpga.git
+git clone https://github.com/hoglet67/AtomFpga.git
 ```
-* Checkout the AtomGodilVideo project:
+* Clone the AtomGodilVideo project:
 ```
-git checkout https://github.com/hoglet67/AtomGodilVideo.git
+git clone https://github.com/hoglet67/AtomGodilVideo.git
 ```
 * Copy the AtomGodilVideo sources into AtomFpga
 ```
