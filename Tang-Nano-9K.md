@@ -28,7 +28,7 @@ Minimally you need:
 * a DVI monitor (via the HDMI connector)
 * a Micro SD/SDHC Card formatted in FAT-32 with the Atom Software Archive unzipped onto it
 * a PS/2 keyboard
-* mono audio (via two 3K3 resistors and a 4.7uF capacitor)
+* mono audio (via two 3K3 resistors and a 4.7nF capacitor)
 
 <a href="url"><img src="/hoglet67/AtomFpga/wiki/images/tangnano9k_breadboard1.jpg" width="640" ></a>
 
