@@ -26,7 +26,7 @@ Features
 
 Minimally you need:
 * power (via the USB C cable)
-* a DVI monitor (via the HDMI connector)
+* a HDMI or DVI monitor (via the HDMI connector)
 * a Micro SD/SDHC Card formatted in FAT-32 with the Atom Software Archive unzipped onto it
 * a PS/2 keyboard
 * mono audio (via two 3K3 resistors and a 4.7nF capacitor)
