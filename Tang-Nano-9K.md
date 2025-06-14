@@ -66,17 +66,8 @@ https://learn.lushaylabs.com/os-toolchain-manual-installation/
 
 * Clone the AtomFpga project:
 ```
-git clone https://github.com/hoglet67/AtomFpga.git
+git clone --recursive https://github.com/hoglet67/AtomFpga.git
 ```
-* Clone the AtomGodilVideo project:
-```
-git clone https://github.com/hoglet67/AtomGodilVideo.git
-```
-* Copy the AtomGodilVideo sources into AtomFpga
-```
-cp -a AtomGodilVideo/src AtomFpga/src/common/AtomGodilVideo
-```
-Sorry about having to do this, at some point I'll change this to a be a git sub-module
 
 * Building AtomFpga
 
