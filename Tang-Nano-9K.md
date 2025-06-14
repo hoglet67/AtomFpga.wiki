@@ -5,8 +5,9 @@ AtomFpga includes a feature-rich port for the [SiPEED Tang Nano 9K](https://wiki
 <a href="url"><img src="/hoglet67/AtomFpga/wiki/images/tangnano9k_breadboard2.jpg" width="640" ></a>
 
 Features
-* HDMI output (640x480 @ 60Hz)
+* DVI/HDMI output (640x480 @ 60Hz)
 * optional VGA output (640x480 @ 60Hz)
+* colour palette (3-bit Red, 3-bit Green, 2-bit Blue)
 * 64K ROM (uses external SPI FLASH)
 * 128K Program RAM (uses PSRAM)
 * 8K Video RAM (used Dual Ported Block RAM)
